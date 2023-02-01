@@ -1,4 +1,5 @@
 User Story #1:
+- As a developer, I want to have a good name for the product
 
 User Story #4:
 - As a student, I want to create an account so that I can apply to job listings

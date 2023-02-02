@@ -9,3 +9,6 @@ User Story #3:
 
 User Story #4:
 - As a user, I want to create an account so that I can apply to job listings
+
+User Story #5:
+- As a student, I want to be able to sort the job postings by company name or job position

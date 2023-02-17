@@ -18,3 +18,6 @@ User Story #6:
 
 User Story #7:
 - As a user, I would like to be able to sign up either as a Company or as a student.
+
+User Story #8:
+- As a company I would like to post my job offering

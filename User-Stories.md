@@ -14,4 +14,7 @@ User Story #5:
 - As a student, I want to be able to sort the job postings by company name or job position
 
 User Story #6:
-- As a user, i would like to view the job application that i have submitted.
+- As a user, I would like to view the job application I submitted.
+
+User Story #7:
+- As a user, I would like to be able to sign up either as a Company or as a student.

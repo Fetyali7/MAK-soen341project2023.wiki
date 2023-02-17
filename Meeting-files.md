@@ -1,6 +1,6 @@
 MAK_Sprint#1_Meeting#1_2023-01-20 (25 min)
 - Discussed project approach
-- Decided on React for front-end, Django on the back-end, SQL for the database
+- Decided on React for front-end, Django on the back-end, and SQL for the database
 
 MAK_Sprint#1_Meeting#2_2023-01-29 (90 min)
 - Decided on group member development roles
@@ -11,4 +11,8 @@ MAK_Sprint#1_Meeting#3_2023-01-31 (30 min)
 
 MAK_Sprint#1_Meeting#4_2023-02-10 (30 min)
 - Discussion about UI design
-- Discussed about what needs to be done
+- Discussed what needs to be done
+
+
+MAK_Sprint#2_Meeting#1_2023-02-16 (30 min)
+- Discussion about UI design

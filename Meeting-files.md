@@ -8,3 +8,7 @@ MAK_Sprint#1_Meeting#2_2023-01-29 (90 min)
 
 MAK_Sprint#1_Meeting#3_2023-01-31 (30 min)
 - Discussed what was left to do for sprint 1
+
+MAK_Sprint#1_Meeting#4_2023-02-10 (30 min)
+- Discussion about UI design
+- Discussed about what needs to be done

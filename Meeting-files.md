@@ -1,6 +1,16 @@
 MAK_Sprint#1_Meeting#1_2023-01-20 (25 min)
+
+Project goal: Create a website for students and employers where students can look for job postings and employers can post job offerings.
+
+- Discussed group member strengths and past website making experience
 - Discussed project approach
 - Decided on React for front-end, Django on the back-end, and SQL for the database
+
+By next meeting group member roles should be decided, ideas for user stories should be discussed
+
+
+***
+
 
 MAK_Sprint#1_Meeting#2_2023-01-29 (90 min)
 - Decided on group member development roles

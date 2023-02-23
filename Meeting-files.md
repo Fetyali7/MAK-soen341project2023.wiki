@@ -30,6 +30,12 @@ Rihazul: Back end
 
 - Discussed user stories
 
+Ask TA if user stories for sprint one should be about product functionalities or if they should be development based
+
+
+***
+
+
 MAK_Sprint#1_Meeting#3_2023-01-31 (30 min)
 - Discussed what was left to do for sprint 1
 

@@ -13,7 +13,15 @@ By next meeting group member roles should be decided, ideas for user stories sho
 
 
 MAK_Sprint#1_Meeting#2_2023-01-29 (90 min)
+
 - Decided on group member development roles
+ Daniel: Front end
+ Ali: Full Stack
+ Michael: Back end
+ Kade: Full Stack
+ Yeprem: Front end
+ Rihazul: Back end
+
 - Discussed user stories
 
 MAK_Sprint#1_Meeting#3_2023-01-31 (30 min)

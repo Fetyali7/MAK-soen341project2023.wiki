@@ -16,12 +16,17 @@ MAK_Sprint#1_Meeting#2_2023-01-29 (90 min)
 
 - Decided on group member development roles
  
- Daniel: Front end
- Ali: Full Stack
- Michael: Back end
- Kade: Full Stack
- Yeprem: Front end
- Rihazul: Back end
+Daniel: Front end
+
+Ali: Full Stack
+
+Michael: Back end
+
+Kade: Full Stack
+
+Yeprem: Front end
+
+Rihazul: Back end
 
 - Discussed user stories
 

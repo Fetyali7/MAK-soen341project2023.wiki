@@ -21,7 +21,7 @@
 ### User Story #5:
 - As a student, I want to be able to sort the job postings by company name or job position
 
-~Story point: 7
+~Story point: 3, one of the risk is the functionality of sorting with a medium probability and impact. The countermeasure is to use testing tools, such as integration testing and user acceptance testing to implement an accurate sorting algorithm. Another risk is related to performance issues with a high probability and impact. The countermeasure is to use techniques, such as caching and indexing to minimize the load on the system and speed up the process to sort. A story point of 3 was given because the level of difficulty is low.
 
 ### User Story #6:
 - As a user, I would like to view the job application I submitted.

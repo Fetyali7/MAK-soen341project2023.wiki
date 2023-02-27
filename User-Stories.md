@@ -33,7 +33,35 @@
 
 ~Story point: 4
 
+
 ### User Story #8:
 - As a company I would like to post my job offering
 
+Tasks:
+- Create react front end for job posting page
+- Add css to job posting page
+- Send posted job to SQL database
+- Post job on finding page from database
+
 ~Story point: 8
+
+### User Story #9:
+- As a company I would like to delete my job offering
+
+Tasks:
+- Implement delete button on finding page job postings
+- Add css to delete button
+- If delete button is pressed delete job posting from database
+
+~Story point: 
+
+### User Story #10:
+- As a company I would like to edit my job offering 
+
+Tasks:
+- Implement edit button on finding page job postings
+- Add css to edit button
+- Implement react for when edit button is pressed to allow editing of job posting
+- When job posting is done being edited send edited job posting to SQL database
+
+~Story point:

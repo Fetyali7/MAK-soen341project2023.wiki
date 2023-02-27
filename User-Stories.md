@@ -42,6 +42,7 @@ Tasks:
 - Add css to job posting page
 - Send posted job to SQL database
 - Post job on finding page from database
+- Add css to finding page
 
 ~Story point: 8
 

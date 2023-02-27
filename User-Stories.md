@@ -26,7 +26,7 @@
 ### User Story #6:
 - As a user, I would like to view the job application I submitted.
 
-~Story point: 5, a risk related could be privacy violation with a low probability and a high impact. The countermeasure is to ensure that the application is not visible for the public but only to the user or have an access control mechanism. Another risk could be an issue related to application visibility with a high probability and a high impact. A countermeasure to avoid this issue is to make sure that the application is visible to the user right after submission.  
+~Story point: 5, a risk related could be privacy violation with a low probability and a high impact. The countermeasure is to ensure that the application is not visible for the public but only to the user or have an access control mechanism. Another risk could be an issue related to application visibility with a high probability and a high impact. A countermeasure to avoid this issue is to make sure that the application is visible to the user right after submission. This user story is straightforward as it displays the information that the user has submitted on the application form, hence the 5 story point.
 
 ### User Story #7:
 - As a user, I would like to be able to sign up either as a Company or as a student.

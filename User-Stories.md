@@ -58,7 +58,7 @@ Tasks:
 - Add css to delete button
 - If delete button is pressed delete job posting from database
 
-~Story point: 
+~Story point: 4 
 
 ### User Story #10:
 - As a company I would like to edit my job offering 
@@ -69,4 +69,4 @@ Tasks:
 - Implement react for when edit button is pressed to allow editing of job posting
 - When job posting is done being edited send edited job posting to SQL database
 
-~Story point:
+~Story point: 8

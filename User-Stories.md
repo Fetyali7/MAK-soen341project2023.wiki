@@ -1,41 +1,41 @@
 ### User Story #1:
 - As a developer, I want to have a good name for the product
 
-~Story point: 1
+**~Story point: 1**
 
 ### User Story #2:
 - As a developer, I want three languages to build a career service
 
-~Story point: 3
+**~Story point: 3**
 
 ### User Story #3:
 - As a developer, I want a design layout for the front-end of the website
 
-~Story point: 9
+**~Story point: 9**
 
 ### User Story #4:
 - As a user, I want to create an account so that I can apply to job listings
 
-~Story point: 6
+**~Story point: 6**
 
 ### User Story #5:
 - As a student, I want to be able to sort the job postings by company name or job position
 
-~Story point: 3, one of the risk is the functionality of sorting with a medium probability and impact. The countermeasure is to use testing tools, such as integration testing and user acceptance testing to implement an accurate sorting algorithm. Another risk is related to performance issues with a high probability and impact. The countermeasure is to use techniques, such as caching and indexing to minimize the load on the system and speed up the process to sort. A story point of 3 was given because the level of difficulty is low.
+~Story point: 3, one of the risk is the functionality of sorting with a medium probability and impact. The countermeasure is to use testing tools, such as integration testing and user acceptance testing to implement an accurate sorting algorithm. Another risk is related to performance issues with a high probability and impact. The countermeasure is to use techniques, such as caching and indexing to minimize the load on the system and speed up the process to sort. A **story point of 3** was given because the level of difficulty is low.
 
 ~Acceptance test suites: Functional and Usability acceptance tests.
 
 ### User Story #6:
 - As a user, I would like to view the job application I submitted.
 
-~Story point: 5, a risk related could be privacy violation with a low probability and a high impact. The countermeasure is to ensure that the application is not visible for the public but only to the user or have an access control mechanism. Another risk could be an issue related to application visibility with a high probability and a high impact. A countermeasure to avoid this issue is to make sure that the application is visible to the user right after submission. This user story is straightforward as it displays the information that the user has submitted on the application form, hence the 5 story point.
+**~Story point: 5**, a risk related could be privacy violation with a low probability and a high impact. The countermeasure is to ensure that the application is not visible for the public but only to the user or have an access control mechanism. Another risk could be an issue related to application visibility with a high probability and a high impact. A countermeasure to avoid this issue is to make sure that the application is visible to the user right after submission. This user story is straightforward as it displays the information that the user has submitted on the application form, hence the 5 story point.
 
 ~Acceptance test suites: Functional and Performance acceptance tests.
 
 ### User Story #7:
 - As a user, I would like to be able to sign up either as a Company or as a student.
 
-~Story point: 4
+**~Story point: 4**
 
 
 ### User Story #8:
@@ -48,7 +48,7 @@ Tasks:
 - Post job on finding page from database
 - Add css to finding page
 
-~Story point: 8
+**~Story point: 8**
 
 ### User Story #9:
 - As a company I would like to delete my job offering
@@ -58,7 +58,7 @@ Tasks:
 - Add css to delete button
 - If delete button is pressed delete job posting from database
 
-~Story point: 4 
+**~Story point: 4** 
 
 ### User Story #10:
 - As a company I would like to edit my job offering 
@@ -69,4 +69,4 @@ Tasks:
 - Implement react for when edit button is pressed to allow editing of job posting
 - When job posting is done being edited send edited job posting to SQL database
 
-~Story point: 8
+**~Story point: 8**

@@ -64,3 +64,10 @@ For next meeting think about website design and become familiar with React and S
 - Feature that needs to be completed is Employer add/edit/delete job listing
 - 2 acceptance tests
 - Implement test infrastructure
+
+***
+## MAK_Sprint#2_Meeting#3_2023-02-28 (104 min)
+### Discussed sprint 2 and did the last touches that needed to be done
+- Adding/Finishing the User story points related to each users stories
+- Discussing the distribution of the tasks and finishing them
+- Finishing up the features that need to be implemented to the web 

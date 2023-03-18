@@ -71,3 +71,13 @@ For next meeting think about website design and become familiar with React and S
 - Adding/Finishing the User story points related to each users stories
 - Discussing the distribution of the tasks and finishing them
 - Finishing up the features that need to be implemented to the web 
+
+
+
+***
+# MAK_Sprint#3_Meeting#1_2023-03-12 (20 min)
+
+## Discuss sprint 3 and finalise with some core features 
+* Adding and finishing user stories for sprint 3
+* Working on student's application form
+* Working and implementing the part where student can view their application 

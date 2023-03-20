@@ -34,6 +34,9 @@
 
 ### User Story #7:
 - As a user, I would like to be able to sign up either as a Company or as a student.
+Tasks:
+- Implement the options applicant or employee
+- Store them in the database
 
 **~Story point: 4**
 
@@ -70,3 +73,10 @@ Tasks:
 - When job posting is done being edited send edited job posting to SQL database
 
 **~Story point: 8**
+
+### User Story #11: User Story #11:
+- As a user, I would like to login
+Tasks:
+- Implement a login page
+- Implement css for the page
+- Get the data from the database and compare them to the values given in the login page

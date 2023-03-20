@@ -81,4 +81,4 @@ Tasks:
 Tasks:
 - Implement a login page
 - Implement css for the page
-- Get the data from the database and compare them to the values given in the login page
+- Get the data from the database and compare them to the values given on the login page and login if they match

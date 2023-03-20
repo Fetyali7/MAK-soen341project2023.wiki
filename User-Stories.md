@@ -34,6 +34,7 @@
 
 ### User Story #7:
 - As a user, I would like to be able to sign up either as a Company or as a student.
+
 Tasks:
 - Implement the options applicant or employee
 - Store them in the database

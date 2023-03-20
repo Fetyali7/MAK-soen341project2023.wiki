@@ -75,7 +75,7 @@ Tasks:
 
 **~Story point: 8**
 
-### User Story #11: User Story #11:
+### User Story #11:
 - As a user, I would like to login
 
 Tasks:

@@ -92,7 +92,7 @@ Tasks:
 - Delete the data from the UserLogin database
 
 ### User Story #13:
-- As a user, I would like to have different pages depending on whether I'm an applicant or an employee
+- As a user, I would like to have different pages such as posting job or job application depending on whether I'm an applicant or an employee
 
 Tasks:
 - Implement a logout page

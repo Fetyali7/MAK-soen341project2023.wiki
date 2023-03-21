@@ -67,7 +67,7 @@ Tasks:
 - Implement delete button on finding page job postings
 - Add css to delete button
 - If delete button is pressed delete job posting from database
-- Only me as a company can delete my own job postings
+- Only I as a company can delete my own job postings
 
 **~Story point: 4** 
 
@@ -79,7 +79,7 @@ Tasks:
 - Add css to edit button
 - Implement react for when edit button is pressed to allow editing of job posting
 - When job posting is done being edited send edited job posting to SQL database
-- Only me as a company can edit my own job postings
+- Only I as a company can edit my own job postings
 
 **~Story point: 8**
 

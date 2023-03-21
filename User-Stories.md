@@ -87,8 +87,8 @@ Tasks:
 - As a user, I would like to logout
 
 Tasks:
-- Implement a logout page
-- Implement css for the page
+- Implement a logout page on the navbar
+- The click works and logs out the user
 - Delete the data from the UserLogin database
 
 ### User Story #13:

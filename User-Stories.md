@@ -81,4 +81,20 @@ Tasks:
 Tasks:
 - Implement a login page
 - Implement css for the page
-- Get the data from the database and compare them to the values given on the login page and login if they match
+- Get the data from the database and compare them to the values given on the login page and login if they match and put them in a new database called UserLogin
+
+### User Story #12:
+- As a user, I would like to logout
+
+Tasks:
+- Implement a logout page
+- Implement css for the page
+- Delete the data from the UserLogin database
+
+### User Story #13:
+- As a user, I would like to have different pages depending on whether I'm an applicant or an employee
+
+Tasks:
+- Implement a logout page
+- Implement css for the page
+- Filter the navbar based on the user being applicant or employee

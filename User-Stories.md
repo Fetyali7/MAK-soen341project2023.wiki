@@ -88,7 +88,7 @@ Tasks:
 
 Tasks:
 - Implement a logout page on the navbar
-- The click works and logs out the user
+- The functionality works and logs out the user
 - Delete the data from the UserLogin database
 
 ### User Story #13:

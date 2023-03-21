@@ -26,7 +26,12 @@
 ~Acceptance test suites: Functional and Usability acceptance tests.
 
 ### User Story #6:
-- As a user, I would like to view the job application I submitted.
+- As an applicant user, I would like to apply to Employers' job postings and get informed by the system in case the Employer selects me for an interview
+
+Tasks:
+- Implement a job application form
+- Implement an inbox page for employers so they get notified when someone applies to their job and an applicant inbox page for applicants so they get notified when an employer selects them for an interview
+- Implement databases for applying and notification
 
 **~Story point: 5**, a risk related could be privacy violation with a low probability and a high impact. The countermeasure is to ensure that the application is not visible for the public but only to the user or have an access control mechanism. Another risk could be an issue related to application visibility with a high probability and a high impact. A countermeasure to avoid this issue is to make sure that the application is visible to the user right after submission. This user story is straightforward as it displays the information that the user has submitted on the application form, hence the 5 story point.
 

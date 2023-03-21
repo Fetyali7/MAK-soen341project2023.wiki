@@ -30,6 +30,7 @@
 
 Tasks:
 - Implement a job application form
+- Implement a page so the applicants can see the jobs they have applied to!
 - Implement an inbox page for employers so they get notified when someone applies to their job and an applicant inbox page for applicants so they get notified when an employer selects them for an interview
 - Implement databases for applying and notification
 

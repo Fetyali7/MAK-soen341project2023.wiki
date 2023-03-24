@@ -105,3 +105,21 @@ Tasks:
 Tasks:
 - Implement the pages
 - Filter the navbar based on the user being an applicant or employee
+
+### User Story #14:
+- Acceptance Tests
+
+Tasks:
+- Acceptance test for Sign up page!
+
+### User Story #15:
+- 
+
+Tasks:
+- 
+
+### User Story #16:
+- As a user, I would like the option to reset my password if I forget
+
+Tasks:
+- 

@@ -57,7 +57,7 @@
 - There is an interview button that will send a message to the applicant that has been accepted
 
 
-# **Acceptance test for submitted page!**
+# **Acceptance test for Submitted page!**
 
 - Only applicant can see this page
 - Shows the company name and description of all job postings that he has applied to

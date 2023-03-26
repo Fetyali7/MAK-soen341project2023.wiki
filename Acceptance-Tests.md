@@ -45,4 +45,13 @@
 
 - Only Employers can see this page
 - Gives an error if input box are empty
-- Clicking on add button will alert the user that the job posting is sucessful
+- Clicking on add button will alert the user that the job posting is successful
+
+
+**Acceptance test for Inbox page!**
+
+- If the user is an Applicant
+- Shows all jobs where they have been accepted by the employer
+- If the user is an Employer
+- Shows all information of applicants that applied to their job postings
+- There is an interview button that will send a message to the applicant that has been accepted

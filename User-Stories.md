@@ -1,22 +1,22 @@
 ### User Story #1:
 - As a developer, I want to have a good name for the product
 
-**~Story point: 1**
+**~Story point: 1**, very low effort needed, easy to come up with a name.
 
 ### User Story #2:
 - As a developer, I want three languages to build a career service
 
-**~Story point: 1**
+**~Story point: 1**, very low effort needed, researched best languages for databases and backend according to javascript.
 
 ### User Story #3:
 - As a developer, I want a design layout for the front-end of the website
 
-**~Story point: 2**
+**~Story point: 2**, low effort, designed the layout using canva.
 
 ### User Story #4:
 - As a user, I want to create an account so that I can apply to job listings
 
-**~Story point: 6**
+**~Story point: 4**, mediocre amount of effort needed in order to learn and then implement/execute task.
 
 ### User Story #5:
 - As a student, I want to be able to sort the job postings by company name or job position
@@ -51,7 +51,7 @@ Tasks:
 ### User Story #8:
 - As a company I would like to post my job offering
 
-Tasks:
+Tasks:https://github.com/Fetyali7/MAK-soen341project2023/wiki/_new
 - Create react front end for job posting page
 - Add css to job posting page
 - Send posted job to SQL database

@@ -97,3 +97,4 @@ For next meeting think about website design and become familiar with React and S
 ## Discuss sprint 3 and conceptualize for sprint 4
 - Adding universal acceptance testing
 - Talked about different features to include in sprint 4 (such as pfp...)
+- Completed user stories for sprint 3

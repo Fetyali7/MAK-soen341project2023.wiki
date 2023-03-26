@@ -1,4 +1,4 @@
-**Acceptance test for Sign up page!**
+# **Acceptance test for Sign up page!**
 
 - Check if inputs box are empty 
     - Username

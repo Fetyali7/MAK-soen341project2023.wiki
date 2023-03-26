@@ -121,7 +121,7 @@ Tasks:
 **~Story point: 2**, low effort needed, manual interpretation of possible outcomes/cases.
 
 ### User Story #15:
-- 
+- As a user, I would like to have a profile page
 
 Tasks:
 - 

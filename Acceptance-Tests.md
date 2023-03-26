@@ -24,3 +24,18 @@
 - Job tab
 - PostJob tab
 - Inbox
+
+**Acceptance test for Job Postings page!**
+
+- Shows all availlable job postings
+
+- Search bar allows to find job postings with specific company name or position
+
+- If the user is an applicant
+
+- There is an apply button under each job postings
+- If the user is an Employer
+
+- There is an edit button and delete button only to their job postings
+- Edit button will navigate to a new page with the job postings information and allow changes to the database.
+- Delete button will remove the job postings from the database

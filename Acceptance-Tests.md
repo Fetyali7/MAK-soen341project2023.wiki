@@ -39,3 +39,10 @@
 - There is an edit button and delete button only to their job postings
 - Edit button will navigate to a new page with the job postings information and allow changes to the database.
 - Delete button will remove the job postings from the database
+
+
+**Acceptance test for Post Job page!**
+
+- Only Employers can see this page
+- Gives an error if input box are empty
+- Clicking on add button will alert the user that the job posting is sucessful

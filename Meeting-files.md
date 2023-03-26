@@ -75,7 +75,7 @@ For next meeting think about website design and become familiar with React and S
 
 
 ***
-# MAK_Sprint#3_Meeting#1_2023-03-12 (25 min)
+## MAK_Sprint#3_Meeting#1_2023-03-12 (25 min)
 
 ## Discuss sprint 3 and finalize with some core features 
 - Adding and finishing user stories for sprint 3
@@ -84,7 +84,7 @@ For next meeting think about website design and become familiar with React and S
 - Working on login and logout page from employer/applicant side
 
 ***
-# MAK_Sprint#3_Meeting#2_2023-03-15 (40 min)
+## MAK_Sprint#3_Meeting#2_2023-03-15 (40 min)
 
 ## Discuss sprint 3
 - Working on "updating" job offers/postings
@@ -92,7 +92,7 @@ For next meeting think about website design and become familiar with React and S
 
 
 ***
-# MAK_Sprint#3_Meeting#3_2023-03-24 (20 min)
+## MAK_Sprint#3_Meeting#3_2023-03-24 (20 min)
 
 ## Discuss sprint 3 and conceptualize for sprint 4
 - Adding universal acceptance testing

@@ -104,7 +104,7 @@ Tasks:
 
 Tasks:
 - Implement the pages
-- Filter the navbar based on the user being an applicant or employee
+- Filter the navbar based on the user being an applicant or employer
 
 ### User Story #14:
 - Acceptance Tests

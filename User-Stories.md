@@ -65,7 +65,7 @@ Tasks:https://github.com/Fetyali7/MAK-soen341project2023/wiki/_new
 - Add css to finding page
 
 **~Story point: 5**, the CSS was a low-effort task. The finding and getting/posting was more difficult due to inexperience.
-**~Risk: 1**, very low risk, name won't affect project much.
+**~Risk: 3**, great risk, this is a major backbone of the website, and without it, may cause major conflicts.
 
 ### User Story #9:
 - As a company I would like to delete my job offering
@@ -77,7 +77,7 @@ Tasks:
 - Only I as a company can delete my own job postings
 
 **~Story point: 4**, we got a hang of the database, so deleting was simple. More effort was done when only allowing the employer to delete their own posting.
-**~Risk: 1**, very low risk, name won't affect project much.
+**~Risk: 1**, low risk, does not affect platform too much.
 
 ### User Story #10:
 - As a company I would like to edit my job offering 
@@ -90,7 +90,7 @@ Tasks:
 - Only I as a company can edit my own job postings
 
 **~Story point: 5**, once again, got the hang of posting/getting the database. Most effort was due to the amount of implementations needed.
-**~Risk: 1**, very low risk, name won't affect project much.
+**~Risk: 1**, very low risk, not editing a job offer is not the end of the world.
 
 ### User Story #11:
 - As a user, I would like to login
@@ -101,7 +101,7 @@ Tasks:
 - Get the data from the database and compare them to the values given on the login page and login if they match and put them in a new database called UserLogin
 
 **~Story point: 3**, low effort. The CSS style is basic and comparing data from user input and database was much more familiar to us.
-**~Risk: 1**, very low risk, name won't affect project much.
+**~Risk: 2**, inorder to post and apply to jobs, users must login, this is risky as an error would lead to unpleasant affects.
 
 ### User Story #12:
 - As a user, I would like to logout

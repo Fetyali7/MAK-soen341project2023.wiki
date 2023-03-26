@@ -110,7 +110,7 @@ Tasks:
 - Implement the pages
 - Filter the navbar based on the user being an applicant or employer
 
-**~Story point: 4**, due to inexperience, most effort was due to learning how to use mapping in javascript.
+**~Story point: 4**, due to inexperience, mediocre effort was due to learning how to use mapping in javascript.
 
 ### User Story #14:
 - Acceptance Tests
@@ -118,7 +118,7 @@ Tasks:
 Tasks:
 - Acceptance test for Sign up page!
 
-**~Story point: 2**
+**~Story point: 2**, low effort needed, manual interpretation of possible outcomes/cases.
 
 ### User Story #15:
 - 

@@ -25,7 +25,7 @@
 - PostJob tab
 - Inbox
 
-**Acceptance test for Job Postings page!**
+# **Acceptance test for Job Postings page!**
 
 - Shows all availlable job postings
 
@@ -41,14 +41,14 @@
 - Delete button will remove the job postings from the database
 
 
-**Acceptance test for Post Job page!**
+# **Acceptance test for Post Job page!**
 
 - Only Employers can see this page
 - Gives an error if input box are empty
 - Clicking on add button will alert the user that the job posting is successful
 
 
-**Acceptance test for Inbox page!**
+# **Acceptance test for Inbox page!**
 
 - If the user is an Applicant
 - Shows all jobs where they have been accepted by the employer
@@ -57,7 +57,7 @@
 - There is an interview button that will send a message to the applicant that has been accepted
 
 
-**Acceptance test for submitted page!**
+# **Acceptance test for submitted page!**
 
 - Only applicant can see this page
 - Shows the company name and description of all job postings that he has applied to

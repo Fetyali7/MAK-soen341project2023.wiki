@@ -82,3 +82,16 @@ For next meeting think about website design and become familiar with React and S
 - Working on student's application form
 - Working and implementing the part where student can view their application 
 - Working on login and logout page from employer/applicant side
+
+***
+# MAK_Sprint#3_Meeting#2_2023-03-15 (40 min)
+
+## Discuss sprint 3
+- Adding universal acceptance testing
+
+
+***
+# MAK_Sprint#3_Meeting#3_2023-03-24 (20 min)
+
+## Discuss sprint 3 and conceptualize for sprint 4
+- Adding universal acceptance testing

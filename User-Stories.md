@@ -2,6 +2,7 @@
 - As a developer, I want to have a good name for the product
 
 **~Story point: 1**, very low effort needed, easy to come up with a name.
+
 **~Risk: 1**, very low risk, name won't affect project much.
 
 ### User Story #2:

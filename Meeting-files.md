@@ -87,7 +87,8 @@ For next meeting think about website design and become familiar with React and S
 # MAK_Sprint#3_Meeting#2_2023-03-15 (40 min)
 
 ## Discuss sprint 3
-- Adding universal acceptance testing
+- Working on "updating" job offers/postings
+- Working on the navigation of applicant and employer, different pages
 
 
 ***
@@ -95,3 +96,4 @@ For next meeting think about website design and become familiar with React and S
 
 ## Discuss sprint 3 and conceptualize for sprint 4
 - Adding universal acceptance testing
+- Talked about different features to include in sprint 4 (such as pfp...)

@@ -145,7 +145,7 @@ Tasks:
 
 **~Story point: 2**, low effort needed, manual interpretation of possible outcomes/cases.
 
-**~Risk: 1**, very low risk, does not affect project too greatly.
+**~Risk: 1**, very low risk, does not affect the project too greatly.
 
 ### User Story #15:
 - As a user, I would like to have a profile page
@@ -153,8 +153,16 @@ Tasks:
 Tasks:
 - 
 
+**~Story point: 2**, low effort needed.
+
+**~Risk: 1**, very low risk, does not affect project too greatly.
+
 ### User Story #16:
 - As a user, I would like the option to reset my password if I forget
 
 Tasks:
 - 
+
+**~Story point: 2**, low effort needed.
+
+**~Risk: 1**, very low risk, does not affect project too greatly.

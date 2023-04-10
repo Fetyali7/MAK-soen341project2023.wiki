@@ -5,28 +5,28 @@
 
 **~Risk: 1**, very low risk, name won't affect project much.
 
-### User Story #2:
+### User Story #2 [Three Programming Languages]:
 - As a developer, I want three languages to build a career service
 
 **~Story point: 1**, very low effort needed, researched best languages for databases and backend according to javascript.
 
 **~Risk: 2**, depending on languages chosen, this may affect future needs for website; somewhat risky.
 
-### User Story #3:
+### User Story #3 [Front-End Layout design]:
 - As a developer, I want a design layout for the front-end of the website
 
 **~Story point: 2**, low effort, designed the layout using canva.
 
 **~Risk: 1**, very low risk, can change the CSS styling easily and not affect the rest of the project.
 
-### User Story #4:
+### User Story #4 [User Account]:
 - As a user, I want to create an account so that I can apply to job listings
 
 **~Story point: 4**, mediocre amount of effort needed in order to learn and then implement/execute task.
 
 **~Risk: 2**, must make database accordingly or else may affect future searches.
 
-### User Story #5:
+### User Story #5 [Job Sorting]:
 - As a student, I want to be able to sort the job postings by company name or job position
 
 ~Story point: 3, one of the risks is the functionality of sorting with a medium probability and impact. The countermeasure is to use testing tools, such as integration testing and user acceptance testing to implement an accurate sorting algorithm. Another risk is related to performance issues with a high probability and impact. The countermeasure is to use techniques, such as caching and indexing to minimize the load on the system and speed up the process to sort. A **story point of 3** was given because the level of difficulty is low.
@@ -35,7 +35,7 @@
 
 ~Acceptance test suites: Functional and Usability acceptance tests.
 
-### User Story #6:
+### User Story #6 [Application and notification from employers]:
 - As an applicant user, I would like to apply to Employers' job postings and get informed by the system in case the Employer selects me for an interview
 
 Tasks:
@@ -50,7 +50,7 @@ Tasks:
 
 ~Acceptance test suites: Functional and Performance acceptance tests.
 
-### User Story #7:
+### User Story #7 [Sign-up page]:
 - As a user, I would like to be able to sign up either as a Company or as a student.
 
 Tasks:
@@ -61,7 +61,7 @@ Tasks:
 
 **~Risk: 2**, mediocre risk, need this functionality to make sure the site performs as envisioned.
 
-### User Story #8:
+### User Story #8 [Employer job postings]:
 - As a company I would like to post my job offering
 
 Tasks:https://github.com/Fetyali7/MAK-soen341project2023/wiki/_new
@@ -75,7 +75,7 @@ Tasks:https://github.com/Fetyali7/MAK-soen341project2023/wiki/_new
 
 **~Risk: 3**, great risk, this is a major backbone of the website, and without it, may cause major conflicts.
 
-### User Story #9:
+### User Story #9 [Delete Job posting]:
 - As a company I would like to delete my job offering
 
 Tasks:
@@ -88,7 +88,7 @@ Tasks:
 
 **~Risk: 1**, low risk, does not affect platform too much.
 
-### User Story #10:
+### User Story #10 [Edit Job posting]:
 - As a company I would like to edit my job offering 
 
 Tasks:
@@ -102,7 +102,7 @@ Tasks:
 
 **~Risk: 1**, very low risk, not editing a job offer is not the end of the world.
 
-### User Story #11:
+### User Story #11 [Login Page settings]:
 - As a user, I would like to login
 
 Tasks:
@@ -114,7 +114,7 @@ Tasks:
 
 **~Risk: 2**, inorder to post and apply to jobs, users must login, this is risky as an error would lead to unpleasant affects.
 
-### User Story #12:
+### User Story #12 [Logout Page settings]:
 - As a user, I would like to logout
 
 Tasks:
@@ -126,7 +126,7 @@ Tasks:
 
 **~Risk: 1**, very low risk, won't affect the platform too much, could implement an instant logout instead.
 
-### User Story #13:
+### User Story #13 [Page Directed for applicant or Employer]:
 - As a user, I would like to have different pages such as posting jobs or job applications depending on whether I'm an applicant or an employee
 
 Tasks:
@@ -137,7 +137,7 @@ Tasks:
 
 **~Risk: 2**, mediocre risk, is a core feature of the platform, and if it does not work may impact us negatively.
 
-### User Story #14:
+### User Story #14 [Acceptance Test]:
 - Acceptance Tests
 
 Tasks:
@@ -147,7 +147,7 @@ Tasks:
 
 **~Risk: 1**, very low risk, does not affect the project too greatly.
 
-### User Story #15:
+### User Story #15 [Profile Page]:
 - As a user, I would like to have a profile page
 
 Tasks:
@@ -158,7 +158,7 @@ Tasks:
 
 **~Risk: 1**, very low risk, does not affect the project too greatly.
 
-### User Story #16:
+### User Story #16 [Reset Password]:
 - As a user, I would like the option to reset my password if I forget
 
 Tasks:

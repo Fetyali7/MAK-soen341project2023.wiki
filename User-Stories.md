@@ -155,7 +155,7 @@ Tasks:
 
 **~Story point: 2**, low effort needed.
 
-**~Risk: 1**, very low risk, does not affect project too greatly.
+**~Risk: 1**, very low risk, does not affect the project too greatly.
 
 ### User Story #16:
 - As a user, I would like the option to reset my password if I forget
@@ -163,6 +163,6 @@ Tasks:
 Tasks:
 - 
 
-**~Story point: 2**, low effort needed.
+**~Story point: 1**, low effort needed.
 
-**~Risk: 1**, very low risk, does not affect project too greatly.
+**~Risk: 1**, low risk, does not affect the project too greatly.

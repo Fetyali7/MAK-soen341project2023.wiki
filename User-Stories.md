@@ -151,7 +151,8 @@ Tasks:
 - As a user, I would like to have a profile page
 
 Tasks:
-- 
+- Create profile page
+- Connection to profile database
 
 **~Story point: 2**, low effort needed.
 
@@ -161,7 +162,7 @@ Tasks:
 - As a user, I would like the option to reset my password if I forget
 
 Tasks:
-- 
+- Connect to database for Login
 
 **~Story point: 1**, low effort needed.
 

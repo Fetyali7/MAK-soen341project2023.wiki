@@ -64,7 +64,7 @@ Tasks:
 ### User Story #8 [Employer job postings]:
 - As a company I would like to post my job offering
 
-Tasks:https://github.com/Fetyali7/MAK-soen341project2023/wiki/_new
+Tasks:
 - Create react front end for job posting page
 - Add css to job posting page
 - Send posted job to SQL database

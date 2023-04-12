@@ -6,4 +6,4 @@
 
 # Back End
 ### Initial analysis
-![initial-back-end](https://user-images.githubusercontent.com/91570457/231320802-e0fd85f1-fbb7-452d-a969-f1a713a63baa.PNG)
+

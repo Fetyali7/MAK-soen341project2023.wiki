@@ -169,7 +169,7 @@ Tasks:
 **~Risk: 1**, low risk, does not affect the project too greatly.
 
 ### User Story #17 [Static analysis with SonarQube]:
--Use SonarQube to analyze front-end and back-end code
+- Use SonarQube to analyze front-end and back-end code
 
 **~Story point: 2**, low effort needed, manual bug fixes.
 

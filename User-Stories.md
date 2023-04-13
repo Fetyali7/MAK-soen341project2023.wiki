@@ -137,17 +137,7 @@ Tasks:
 
 **~Risk: 2**, mediocre risk, is a core feature of the platform, and if it does not work may impact us negatively.
 
-### User Story #14 [Acceptance Test]:
-- Acceptance Tests
-
-Tasks:
-- Acceptance test for Sign up page!
-
-**~Story point: 2**, low effort needed, manual interpretation of possible outcomes/cases.
-
-**~Risk: 1**, very low risk, does not affect the project too greatly.
-
-### User Story #15 [Profile Page]:
+### User Story #14 [Profile Page]:
 - As a user, I would like to have a profile page
 
 Tasks:
@@ -158,7 +148,7 @@ Tasks:
 
 **~Risk: 1**, very low risk, does not affect the project too greatly.
 
-### User Story #16 [Reset Password]:
+### User Story #15 [Reset Password]:
 - As a user, I would like the option to reset my password if I forget
 
 Tasks:
@@ -168,9 +158,16 @@ Tasks:
 
 **~Risk: 1**, low risk, does not affect the project too greatly.
 
-### User Story #17 [Static analysis with SonarQube]:
+### User Story #16 [Static analysis with SonarQube]:
 - Use SonarQube to analyze front-end and back-end code
 
 **~Story point: 2**, low effort needed, manual bug fixes.
 
 **~Risk: 1**, very low risk, does not affect the project too greatly.
+
+### User Story #17 [CI Pipeline]
+- Set up a continuous integration pipeline using Jest
+
+**~Story point: 3**, minimal effort needed.
+
+**~Risk: 1**, very low risk as it won't affect the project.

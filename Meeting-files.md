@@ -98,3 +98,20 @@ For next meeting think about website design and become familiar with React and S
 - Adding universal acceptance testing
 - Talked about different features to include in sprint 4 (such as pfp...)
 - Completed user stories for sprint 3
+
+
+
+***
+## MAK_Sprint#4_Meeting#1_2023-04-11 (56 min)
+
+## Discuss sprint 4 and finalize
+-Acceptance testing
+-Continuous integration
+-Debug management
+
+***
+## MAK_Sprint#4_Meeting#2_2023-04-12 (34 min)
+
+## Discuss sprint 4
+-Discussed presentation and what to do
+

@@ -148,24 +148,16 @@ Tasks:
 
 **~Risk: 1**, very low risk, does not affect the project too greatly.
 
-### User Story #15 [Reset Password]:
-- As a user, I would like the option to reset my password if I forget
 
-Tasks:
-- Connect to database for Login
 
-**~Story point: 1**, low effort needed.
-
-**~Risk: 1**, low risk, does not affect the project too greatly.
-
-### User Story #16 [Static analysis with SonarQube]:
+### User Story #15 [Static analysis with SonarQube]:
 - Use SonarQube to analyze front-end and back-end code
 
 **~Story point: 2**, low effort needed, manual bug fixes.
 
 **~Risk: 1**, very low risk, does not affect the project too greatly.
 
-### User Story #17 [CI Pipeline]
+### User Story #16 [CI Pipeline]
 - Set up a continuous integration pipeline using Jest
 
 **~Story point: 3**, minimal effort needed.
